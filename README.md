@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Ruchita Dhakate</h1>
-<h3 align="center">Data Science Engineering Student | Machine Learning Enthusiast | Python Developer</h3>
+<h3 align="center">Data Science Engineering Student | Machine Learning Enthusiast | Aspiring Data Scientist </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Data+Science+Engineering+Student;Machine+Learning+Enthusiast;Python+Developer;Web+Development+Learner;Building+Real+World+Projects" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Data+Science+Engineering+Student;Machine+Learning+Enthusiast;Python+Learner;Web+Development+Learner;Building+Real+World+Projects" />
 </p>
 
 ---
@@ -13,7 +13,7 @@
 💻 Passionate about Machine Learning, Python & Web Development  
 🚀 Building real-world AI & Data Science projects  
 📚 Learning by creating practical applications  
-🎯 Goal: Become a Data Scientist & Software Developer  
+🎯 Goal: Become a Data Scientist & Data Engineer 
 
 ---
 
@@ -22,7 +22,7 @@
 ## 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c" />
+<img src="https://skillicons.dev/icons?i=python,java,c" />
 </p>
 
 ## 🌐 Web Development
@@ -34,7 +34,7 @@
 ## 🤖 Technologies & Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flutter" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ### 📚 Currently Learning
@@ -173,6 +173,7 @@ https://github.com/ruchitaclub/hire-me-ai
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
 </a>
 </p>
+https://www.linkedin.com/in/ruchita-dhakat-177b10383
 
 ---
 
